@@ -10,6 +10,7 @@ Raven's weekly X report on the AI circle: a short summary, up to three Must Know
 
 | 週次 | 期間 | 本週出圈 | 檔案 | 網站 |
 |---|---|---|---|---|
+| 2026-12-22 | 12/22–12/29 | Nicolas Bustamante | [issues/2026-12-22.md](issues/2026-12-22.md) | [看網站](https://weekly-x-trend-pulse.lovable.app/?week=2026-12-22) |
 | 2026-12-15 | 12/15–12/22 | Sam Rodriques | [issues/2026-12-15.md](issues/2026-12-15.md) | [看網站](https://weekly-x-trend-pulse.lovable.app/?week=2026-12-15) |
 | 2026-12-08 | 12/8–12/15 | xQc | [issues/2026-12-08.md](issues/2026-12-08.md) | [看網站](https://weekly-x-trend-pulse.lovable.app/?week=2026-12-08) |
 
